@@ -1,9 +1,9 @@
 {
-  "lastSyncAt": "2026-11-28T14:25:26.773Z",
-  "lastNewsSyncAt": "2026-11-28T14:25:26.773Z",
+  "lastSyncAt": "2026-11-29T14:27:49.151Z",
+  "lastNewsSyncAt": "2026-11-29T14:27:49.151Z",
   "lastSyncOk": true,
   "lastError": null,
-  "durationMs": 13837,
+  "durationMs": 10126,
   "sources": {
     "govuk-register": {
       "ok": true,
@@ -27,18 +27,13 @@
       "count": 0,
       "error": "403 Forbidden for https://www.themuse.com/api/public/jobs?page=0&location=London%2C%20United%20Kingdom&descending=true"
     },
+    "himalayas": {
+      "ok": true,
+      "count": 7
+    },
     "remotive": {
       "ok": true,
       "count": 0
-    },
-    "himalayas": {
-      "ok": true,
-      "count": 3
-    },
-    "landingjobs": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Forbidden for https://landing.jobs/api/v1/jobs?limit=150"
     },
     "jobicy": {
       "ok": true,
@@ -48,9 +43,14 @@
       "ok": true,
       "count": 4
     },
+    "landingjobs": {
+      "ok": false,
+      "count": 0,
+      "error": "403 Forbidden for https://landing.jobs/api/v1/jobs?limit=150"
+    },
     "remoteok": {
       "ok": true,
-      "count": 10
+      "count": 7
     },
     "visa-news": {
       "ok": true,
@@ -58,7 +58,7 @@
     },
     "weworkremotely": {
       "ok": true,
-      "count": 121
+      "count": 122
     },
     "ats-boards": {
       "ok": true,
@@ -66,12 +66,12 @@
     },
     "teaching-vacancies": {
       "ok": true,
-      "count": 671
+      "count": 662
     }
   },
   "sponsorCount": 121667,
-  "jobCount": 770,
-  "confirmedCount": 4,
+  "jobCount": 787,
+  "confirmedCount": 5,
   "newsCount": 30,
   "registerUpdatedAt": "2026-11-27T10:34:57+00:00",
   "registerFilename": "SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv"
