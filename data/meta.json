@@ -1,9 +1,9 @@
 {
-  "lastSyncAt": "2026-11-29T14:27:49.151Z",
-  "lastNewsSyncAt": "2026-11-29T14:27:49.151Z",
+  "lastSyncAt": "2026-11-30T17:16:18.482Z",
+  "lastNewsSyncAt": "2026-11-30T17:16:18.482Z",
   "lastSyncOk": true,
   "lastError": null,
-  "durationMs": 10126,
+  "durationMs": 13919,
   "sources": {
     "govuk-register": {
       "ok": true,
@@ -22,6 +22,10 @@
       "count": 0,
       "error": "403 Forbidden for https://www.arbeitnow.co.uk/api/job-board-api?visa_sponsorship=true"
     },
+    "remotive": {
+      "ok": true,
+      "count": 0
+    },
     "themuse": {
       "ok": false,
       "count": 0,
@@ -29,50 +33,46 @@
     },
     "himalayas": {
       "ok": true,
-      "count": 7
-    },
-    "remotive": {
-      "ok": true,
-      "count": 0
-    },
-    "jobicy": {
-      "ok": true,
-      "count": 100
-    },
-    "workingnomads": {
-      "ok": true,
-      "count": 4
+      "count": 3
     },
     "landingjobs": {
       "ok": false,
       "count": 0,
       "error": "403 Forbidden for https://landing.jobs/api/v1/jobs?limit=150"
     },
+    "jobicy": {
+      "ok": true,
+      "count": 100
+    },
     "remoteok": {
       "ok": true,
       "count": 7
     },
+    "workingnomads": {
+      "ok": true,
+      "count": 4
+    },
     "visa-news": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "weworkremotely": {
       "ok": true,
-      "count": 122
+      "count": 124
     },
     "ats-boards": {
       "ok": true,
-      "count": 748
+      "count": 750
     },
     "teaching-vacancies": {
       "ok": true,
-      "count": 662
+      "count": 640
     }
   },
-  "sponsorCount": 121667,
-  "jobCount": 787,
+  "sponsorCount": 121619,
+  "jobCount": 789,
   "confirmedCount": 5,
-  "newsCount": 30,
-  "registerUpdatedAt": "2026-11-27T10:34:57+00:00",
-  "registerFilename": "SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv"
+  "newsCount": 31,
+  "registerUpdatedAt": "2026-11-30T09:22:14+00:00",
+  "registerFilename": "SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-30.csv"
 }
