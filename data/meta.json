@@ -1,9 +1,9 @@
 {
-  "lastSyncAt": "2026-12-02T00:08:57.023Z",
-  "lastNewsSyncAt": "2026-12-02T00:08:57.023Z",
+  "lastSyncAt": "2026-12-03T05:25:14.640Z",
+  "lastNewsSyncAt": "2026-12-03T05:25:14.640Z",
   "lastSyncOk": true,
   "lastError": null,
-  "durationMs": 38040,
+  "durationMs": 10033,
   "sources": {
     "govuk-register": {
       "ok": true,
@@ -20,7 +20,12 @@
     "arbeitnow": {
       "ok": false,
       "count": 0,
-      "error": "403 Forbidden for https://www.arbeitnow.co.uk/api/job-board-api"
+      "error": "403 Forbidden for https://www.arbeitnow.co.uk/api/job-board-api?visa_sponsorship=true"
+    },
+    "remoteok": {
+      "ok": false,
+      "count": 0,
+      "error": "502 Bad Gateway for https://remoteok.com/api"
     },
     "remotive": {
       "ok": true,
@@ -31,48 +36,44 @@
       "count": 0,
       "error": "403 Forbidden for https://www.themuse.com/api/public/jobs?page=0&location=London%2C%20United%20Kingdom&descending=true"
     },
-    "himalayas": {
+    "workingnomads": {
       "ok": true,
-      "count": 14
+      "count": 4
     },
     "jobicy": {
       "ok": true,
       "count": 100
-    },
-    "remoteok": {
-      "ok": true,
-      "count": 7
     },
     "landingjobs": {
       "ok": false,
       "count": 0,
       "error": "403 Forbidden for https://landing.jobs/api/v1/jobs?limit=150"
     },
-    "workingnomads": {
+    "himalayas": {
       "ok": true,
-      "count": 4
+      "count": 5
+    },
+    "weworkremotely": {
+      "ok": true,
+      "count": 121
     },
     "visa-news": {
       "ok": true,
       "count": 30
     },
-    "weworkremotely": {
+    "ats-boards": {
       "ok": true,
-      "count": 120
+      "count": 755
     },
     "teaching-vacancies": {
       "ok": true,
-      "count": 702
-    },
-    "ats-boards": {
-      "ok": true,
-      "count": 750
+      "count": 681
     }
   },
-  "sponsorCount": 121626,
-  "jobCount": 793,
-  "confirmedCount": 8,
+  "sponsorCount": 121638,
+  "jobCount": 781,
+  "confirmedCount": 5,
   "newsCount": 30,
-  "registerUpdatedAt": "2026-12-01T10:32:23+00:00",
-  "registerFilename": "SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-01.csv"
+  "registerUpdatedAt": "2026-12-02T11:47:38+00:00",
+  "registerFilename": "SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-02.csv"
 }
